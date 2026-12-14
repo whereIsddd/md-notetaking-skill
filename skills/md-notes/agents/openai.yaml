@@ -1,0 +1,4 @@
+interface:
+  display_name: "MD Notes"
+  short_description: "Turn PDFs, screenshots and rough notes into concise Markdown"
+  default_prompt: "Use $md-notes to turn these materials into Markdown in my usual style, adding at most one short explanation per topic."
